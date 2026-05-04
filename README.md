@@ -13,9 +13,9 @@ A modern React application that fetches and displays random user profiles from t
 
 ## Tech Stack
 
-- **React 18** - UI library
+- **React 19** - UI library
 - **Vite** - Build tool
-- **Tailwind CSS** - Styling
+- **Tailwind CSS v4** - Styling (using `@tailwindcss/vite` plugin)
 - **FreeAPI** - Random Users API
 
 ## Getting Started
@@ -42,7 +42,7 @@ npm install
 npm run dev
 ```
 
-The app will be available at `http://localhost:5173`
+The app will be available at `http://localhost:5176`
 
 ## API Structure
 
@@ -64,7 +64,7 @@ src/
 │   └── UserCard.jsx      # Individual user card component
 ├── App.jsx               # Main app component
 ├── main.jsx              # React entry point
-├── index.css             # Global styles + Tailwind
+├── index.css             # Global styles + Tailwind v4 import
 └── App.css               # Additional component styles
 ```
 
